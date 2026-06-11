@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Epilepsy Safe School Project trains educators and empowers schools to protect, include, and support every child living with epilepsy." />
+  <title>Epilepsy Safe School Project</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Epilepsy Safe School Project — Home">
+        <img src="ESS_LOGO.png" alt="Epilepsy Safe School Project Logo" class="nav-logo-img" />
+      </a>
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#schools" class="nav-link" data-section="schools">For Schools</a></li>
+        <li><a href="#teachers" class="nav-link" data-section="teachers">For Teachers</a></li>
+        <li><a href="#parents" class="nav-link" data-section="parents">For Parents</a></li>
+        <li><a href="#resources" class="nav-link" data-section="resources">Resources</a></li>
+        <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content" data-reveal>
+        <div class="hero-badge">
+          
+        </div>
+        <h1 class="hero-headline">
+          Epilepsy Safe<br /><span class="gradient-text">School Project</span>
+        </h1>
+        <p class="hero-tagline">No child left out. No teacher unsure.</p>
+        <p class="hero-desc">
+          A structured, evidence-based programme equipping schools across Nigeria with the knowledge, tools, and confidence to protect and include every child living with epilepsy — from classroom to community.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fa-solid fa-handshake" aria-hidden="true"></i> Join the Project
+          </a>
+          <a href="#about" class="btn btn-ghost">
+            Learn More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">50M+</span>
+            <span class="stat-label">People with epilepsy worldwide</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-num">80%</span>
+            <span class="stat-label">Live in low-income countries</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-num">75%</span>
+            <span class="stat-label">Remain undertreated</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-illustration" aria-hidden="true" data-reveal data-reveal-delay="200">
+        <svg viewBox="0 0 520 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="School scene illustration">
+          <!-- Background school building -->
+          <rect x="60" y="200" width="400" height="230" rx="8" fill="#EDE9FE" />
+          <rect x="60" y="180" width="400" height="30" rx="4" fill="#DDD6FE" />
+          <!-- Roof -->
+          <polygon points="260,100 40,185 480,185" fill="#8B5CF6" opacity="0.15"/>
+          <polygon points="260,115 55,182 465,182" fill="#6D28D9" opacity="0.2"/>
+          <!-- Windows -->
+          <rect x="90" y="215" width="60" height="50" rx="4" fill="white" opacity="0.7"/>
+          <rect x="175" y="215" width="60" height="50" rx="4" fill="white" opacity="0.7"/>
+          <rect x="285" y="215" width="60" height="50" rx="4" fill="white" opacity="0.7"/>
+          <rect x="370" y="215" width="60" height="50" rx="4" fill="white" opacity="0.7"/>
+          <!-- Door -->
+          <rect x="215" y="320" width="90" height="110" rx="6" fill="#6D28D9" opacity="0.3"/>
+          <circle cx="297" cy="375" r="5" fill="#6D28D9" opacity="0.6"/>
+          <!-- Flag -->
+          <line x1="260" y1="80" x2="260" y2="120" stroke="#6D28D9" stroke-width="3"/>
+          <rect x="260" y="80" width="35" height="22" rx="2" fill="#6D28D9" opacity="0.8"/>
+          <!-- Ground -->
+          <ellipse cx="260" cy="430" rx="200" ry="12" fill="#DDD6FE" opacity="0.5"/>
+          <!-- Person 1 — Student left -->
+          <circle cx="130" cy="340" r="20" fill="#C4B5FD"/>
+          <rect x="115" y="360" width="30" height="50" rx="8" fill="#8B5CF6"/>
+          <rect x="108" y="365" width="12" height="35" rx="6" fill="#8B5CF6"/>
+          <rect x="135" y="365" width="12" height="35" rx="6" fill="#8B5CF6"/>
+          <rect x="118" y="408" width="12" height="30" rx="6" fill="#7C3AED"/>
+          <rect x="132" y="408" width="12" height="30" rx="6" fill="#7C3AED"/>
+          <!-- Backpack -->
+          <rect x="143" y="362" width="16" height="24" rx="4" fill="#4C1D95" opacity="0.7"/>
+          <!-- Person 2 — Teacher center -->
+          <circle cx="260" cy="330" r="24" fill="#A78BFA"/>
+          <rect x="242" y="354" width="36" height="60" rx="8" fill="#5B21B6"/>
+          <rect x="233" y="360" width="14" height="40" rx="6" fill="#5B21B6"/>
+          <rect x="269" y="360" width="14" height="40" rx="6" fill="#5B21B6"/>
+          <rect x="244" y="412" width="14" height="28" rx="6" fill="#4C1D95"/>
+          <rect x="262" y="412" width="14" height="28" rx="6" fill="#4C1D95"/>
+          <!-- Clipboard -->
+          <rect x="272" y="358" width="20" height="26" rx="3" fill="white" opacity="0.85"/>
+          <rect x="275" y="362" width="14" height="2" rx="1" fill="#6D28D9" opacity="0.6"/>
+          <rect x="275" y="367" width="10" height="2" rx="1" fill="#6D28D9" opacity="0.4"/>
+          <rect x="275" y="372" width="12" height="2" rx="1" fill="#6D28D9" opacity="0.4"/>
+          <!-- Person 3 — Student right -->
+          <circle cx="390" cy="345" r="20" fill="#C4B5FD"/>
+          <rect x="375" y="365" width="30" height="50" rx="8" fill="#7C3AED"/>
+          <rect x="368" y="370" width="12" height="33" rx="6" fill="#7C3AED"/>
+          <rect x="395" y="370" width="12" height="33" rx="6" fill="#7C3AED"/>
+          <rect x="378" y="413" width="12" height="28" rx="6" fill="#6D28D9"/>
+          <rect x="392" y="413" width="12" height="28" rx="6" fill="#6D28D9"/>
+          <!-- Healthcare worker -->
+          <circle cx="175" cy="355" r="18" fill="#EDE9FE"/>
+          <rect x="161" y="373" width="28" height="45" rx="7" fill="white"/>
+          <!-- Red cross on coat -->
+          <rect x="173" y="378" width="4" height="12" rx="1" fill="#EF4444"/>
+          <rect x="169" y="382" width="12" height="4" rx="1" fill="#EF4444"/>
+          <rect x="154" y="378" width="10" height="30" rx="5" fill="white"/>
+          <rect x="179" y="378" width="10" height="30" rx="5" fill="white"/>
+          <rect x="164" y="416" width="10" height="25" rx="5" fill="#E5E7EB"/>
+          <rect x="178" y="416" width="10" height="25" rx="5" fill="#E5E7EB"/>
+          <!-- Awareness ribbon floating -->
+          <g transform="translate(420, 140) rotate(-15)">
+            <path d="M0,0 C8,-12 18,-12 18,0 C18,10 9,18 9,26 C9,18 0,10 0,0Z" fill="#8B5CF6" opacity="0.8"/>
+            <path d="M9,26 C9,18 18,10 18,0 C18,12 28,12 28,0 C28,10 19,18 19,26 C19,26 14,34 9,26Z" fill="#6D28D9" opacity="0.8"/>
+          </g>
+          <!-- Brain icon floating -->
+          <circle cx="80" cy="160" r="28" fill="#EDE9FE" opacity="0.8"/>
+          <path d="M70,155 C68,148 72,143 78,143 C80,140 84,139 87,141 C90,138 95,139 96,143 C101,143 104,148 102,154 C104,158 103,163 100,165 C100,169 97,172 93,172 C91,175 87,175 85,173 C82,175 78,174 77,171 C73,171 70,168 70,164 C68,162 68,158 70,155Z" fill="#8B5CF6" opacity="0.6"/>
+          <path d="M80,152 C80,152 84,148 88,152" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M78,157 C78,157 83,153 88,157 C93,161 88,165 88,165" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <!-- Floating particles -->
+          <circle cx="450" cy="250" r="5" fill="#8B5CF6" opacity="0.4"/>
+          <circle cx="70" cy="300" r="4" fill="#6D28D9" opacity="0.3"/>
+          <circle cx="470" cy="160" r="7" fill="#DDD6FE" opacity="0.7"/>
+          <circle cx="45" cy="220" r="6" fill="#C4B5FD" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== WHY THIS MATTERS ===== -->
+  <section class="why-matters" id="why" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-label" data-reveal>Why This Matters</div>
+      <h2 class="section-title" id="why-heading" data-reveal>
+        Every school day is an opportunity<br />to protect a child
+      </h2>
+      <p class="section-sub" data-reveal>
+        Epilepsy affects approximately 1 in 100 school-age children. Most seizures occur without warning. The difference between a safe school and a dangerous one is preparation.
+      </p>
+      <div class="cards-grid three-col">
+        <article class="card card-glass" data-reveal data-reveal-delay="0">
+          <div class="card-icon-wrap purple">
+            <i class="fa-solid fa-brain" aria-hidden="true"></i>
+          </div>
+          <h3 class="card-title">Knowledge</h3>
+          <p class="card-desc">Understanding what epilepsy is — its neurological basis, its triggers, and its many forms — removes fear and replaces it with competence. Informed educators make safer schools.</p>
+          <div class="card-stat">
+            <span class="card-stat-num">1 in 100</span>
+            <span class="card-stat-label">school children have epilepsy</span>
+          </div>
+        </article>
+        <article class="card card-glass featured" data-reveal data-reveal-delay="100">
+          <div class="card-icon-wrap white">
+            <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+          </div>
+          <h3 class="card-title">Safety</h3>
+          <p class="card-desc">Seizure first aid is a life skill. Simple, evidence-based steps — known to every staff member — can prevent injury, reduce fear, and save lives during a medical event at school.</p>
+          <div class="card-stat">
+            <span class="card-stat-num">70%</span>
+            <span class="card-stat-label">of seizures resolve without medication</span>
+          </div>
+        </article>
+        <article class="card card-glass" data-reveal data-reveal-delay="200">
+          <div class="card-icon-wrap purple">
+            <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+          </div>
+          <h3 class="card-title">Inclusion</h3>
+          <p class="card-desc">Children with epilepsy are often excluded, teased, or held back academically due to stigma and misunderstanding. Inclusive schools give every child the dignity of full participation.</p>
+          <div class="card-stat">
+            <span class="card-stat-num">3 in 4</span>
+            <span class="card-stat-label">children face stigma in school</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content" data-reveal>
+          <div class="section-label">About the Project & Project Lead</div>
+          <h2 class="section-title" id="about-heading">
+            No Child Left Out. 
+.<br />No Teacher Unsure.
+          </h2>
+          <p class="body-text">
+            Prof. Adenike Oluwayemisi Jimoh is a Paediatric Neurologist and child health advocate with a passion for improving the lives of children living with neurological conditions, particularly epilepsy. She is the Principal Investigator of the Epilepsy-Safe Schools Project. She has extensive experience in clinical care, research, medical education, and community health initiatives. Through the Epilepsy-Safe School Project, she is working with schools, parents, and healthcare professionals to create safer and more inclusive learning environments for children affected by epilepsy. Her vision for the project is captured in its guiding message:
+</p>
+          <p class="body-text">
+          She believes that every child deserves the opportunity to learn, participate, and succeed in a safe and supportive environment; that every teacher should have the knowledge and confidence to respond appropriately when a child experiences a seizure; and that every learner has a role in supporting and including their peers.</p>
+          <div class="mission-vision">
+            <div class="mv-item">
+              <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+              <div>
+                <strong>Mission</strong>
+                <p>To equip Nigerian schools with the knowledge and tools to safely include and support every child living with epilepsy.</p>
+              </div>
+            </div>
+            <div class="mv-item">
+              <i class="fa-solid fa-eye" aria-hidden="true"></i>
+              <div>
+                <strong>Vision</strong>
+                <p>A future where no child with epilepsy is excluded, endangered, or stigmatised within the school environment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-timeline" data-reveal data-reveal-delay="150">
+          <div class="timeline-heading">Our Approach</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-step">Phase 1</span>
+                <h4>Train Staff</h4>
+                <p>Equip all school staff with seizure recognition, first aid, and anti-stigma education through structured workshops.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-step">Phase 2</span>
+                <h4>Upgrade Preparedness</h4>
+                <p>Conduct school-level clinic assessments and implement epilepsy action plans, signage, and resource materials.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-step">Phase 3</span>
+                <h4>Reduce Stigma</h4>
+                <p>Deliver age-appropriate awareness sessions for students and community-facing PTA engagements to shift cultural narratives.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-step">Phase 4</span>
+                <h4>Measure Impact</h4>
+                <p>Pre and post assessments track changes in knowledge, attitudes, and school safety preparedness across all participating institutions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUNDING ===== -->
+  <section class="funding" aria-labelledby="funding-heading">
+    <div class="container">
+      <h2 class="section-title centered" id="funding-heading" data-reveal>Meet Our Funders</h2>
+      <div class="funders-grid" data-reveal>
+        </div>
+        <div class="funder-card">
+        
+          <h3>Yonsei University Health System</h3>
+          <div align="right">
+          <img src="yonsei_logo.png" alt="University College London Logo" class="funder-i"  width="100cm"  />
+          </div>
+          <p>Medical Mission Centre, Yonsei Institute for Global Health, Yonsei University Health System, Seoul, Republic of Korea.</p>
+        
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR SCHOOLS ===== -->
+  <section class="for-schools" id="schools" aria-labelledby="schools-heading">
+    <div class="container">
+      <div class="section-label centered" data-reveal>For Schools</div>
+      <h2 class="section-title centered" id="schools-heading" data-reveal>
+        Everything your school needs<br />to become epilepsy-safe
+      </h2>
+      <p class="section-sub centered" data-reveal>
+        Our programme is designed for real school environments  practical, structured, and delivered by healthcare professionals.
+      </p>
+      <div class="cards-grid five-col">
+        <article class="service-card" data-reveal data-reveal-delay="0">
+          <div class="service-icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+          <h3>Staff Training</h3>
+          <p>Comprehensive, WHO-aligned training covering neurology basics, seizure recognition, first aid, and inclusive practice for all school staff.</p>
+        </article>
+        <article class="service-card" data-reveal data-reveal-delay="80">
+          <div class="service-icon"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i></div>
+          <h3>Clinic Assessments</h3>
+          <p>On-site clinical review of your school's current preparedness, healthcare resources, and emergency response capacity.</p>
+        </article>
+        <article class="service-card" data-reveal data-reveal-delay="160">
+          <div class="service-icon"><i class="fa-solid fa-kit-medical" aria-hidden="true"></i></div>
+          <h3>First Aid Resources</h3>
+          <p>Laminated quick-reference guides, seizure action plan templates, and illustrated posters installed in key school locations.</p>
+        </article>
+        <article class="service-card" data-reveal data-reveal-delay="240">
+          <div class="service-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+          <h3>PTA Awareness Session</h3>
+          <p>A structured community-facing session equipping parents and guardians with accurate information and the tools to support their children.</p>
+        </article>
+        <article class="service-card" data-reveal data-reveal-delay="320">
+          <div class="service-icon"><i class="fa-solid fa-child-reaching" aria-hidden="true"></i></div>
+          <h3>Children's Awareness Session</h3>
+          <p>Age-appropriate classroom sessions that normalise epilepsy, build peer empathy, and reduce stigma among students.</p>
+        </article>
+      </div>
+
+      <!-- Participation Flow -->
+      <div class="participation-flow" data-reveal>
+        <div class="pf-heading">How Schools Participate</div>
+        <div class="pf-steps">
+          <div class="pf-step">
+            <div class="pf-step-num">01</div>
+            <div class="pf-step-content">
+              <h4>Express Interest</h4>
+              <p>Contact us via the form below or reach out directly to register your school's interest.</p>
+            </div>
+          </div>
+          <div class="pf-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="pf-step">
+            <div class="pf-step-num">02</div>
+            <div class="pf-step-content">
+              <h4>Baseline Assessment</h4>
+              <p>We conduct a brief pre-programme evaluation of current knowledge and school preparedness.</p>
+            </div>
+          </div>
+          <div class="pf-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="pf-step">
+            <div class="pf-step-num">03</div>
+            <div class="pf-step-content">
+              <h4>Programme Delivery</h4>
+              <p>Full programme delivered over two school days by trained healthcare professionals.</p>
+            </div>
+          </div>
+          <div class="pf-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+          <div class="pf-step">
+            <div class="pf-step-num">04</div>
+            <div class="pf-step-content">
+              <h4>Certification</h4>
+              <p>Participating staff receive certificates. The school receives Epilepsy Safe School recognition.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR TEACHERS ===== -->
+  <section class="for-teachers" id="teachers" aria-labelledby="teachers-heading">
+    <div class="container">
+      <div class="teachers-grid">
+        <div class="teachers-content" data-reveal>
+          <div class="section-label">For Teachers</div>
+          <h2 class="section-title" id="teachers-heading">
+            Your training journey,<br />step by step
+          </h2>
+          <p class="body-text">
+            Teachers are the frontline of any school's response to a medical emergency. Our training is structured to build genuine competence not just awareness  so that when a seizure occurs, you know exactly what to do.
+          </p>
+          <p class="body-text">
+            The programme is practical, evidence-based, and designed to fit within a school timetable. No medical background is required.
+          </p>
+          <div class="teacher-outcomes">
+            <div class="outcome-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              <span>Identify the warning signs of different seizure types</span>
+            </div>
+            <div class="outcome-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              <span>Administer seizure first aid confidently and correctly</span>
+            </div>
+            <div class="outcome-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              <span>Communicate effectively with the child and their family</span>
+            </div>
+            <div class="outcome-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              <span>Foster an inclusive classroom environment</span>
+            </div>
+            <div class="outcome-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              <span>Respond to misconceptions from peers and parents</span>
+            </div>
+          </div>
+        </div>
+        <div class="training-journey" data-reveal data-reveal-delay="150">
+          <div class="journey-card">
+            <div class="journey-step active">
+              <div class="journey-step-icon"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i></div>
+              <div class="journey-step-content">
+                <span class="journey-label">Step 1</span>
+                <h4>Pre-Training Assessment</h4>
+                <p>A brief questionnaire measuring baseline knowledge of epilepsy, seizure recognition, and current school preparedness.</p>
+              </div>
+            </div>
+            <div class="journey-connector" aria-hidden="true"></div>
+            <div class="journey-step">
+              <div class="journey-step-icon"><i class="fa-solid fa-chalkboard-teacher" aria-hidden="true"></i></div>
+              <div class="journey-step-content">
+                <span class="journey-label">Step 2</span>
+                <h4>Training Programme</h4>
+                <p>Structured workshops covering neurology, seizure types, first aid protocols, anti-stigma practice, and inclusive classroom strategies.</p>
+              </div>
+            </div>
+            <div class="journey-connector" aria-hidden="true"></div>
+            <div class="journey-step">
+              <div class="journey-step-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+              <div class="journey-step-content">
+                <span class="journey-label">Step 3</span>
+                <h4>Post-Training Assessment</h4>
+                <p>A follow-up evaluation demonstrating knowledge gained and readiness to apply learning in a real school setting.</p>
+              </div>
+            </div>
+            <div class="journey-connector" aria-hidden="true"></div>
+            <div class="journey-step">
+              <div class="journey-step-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+              <div class="journey-step-content">
+                <span class="journey-label">Step 4</span>
+                <h4>Certification</h4>
+                <p>Teachers who complete the full programme receive an official Epilepsy Safe School Project certificate of completion.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR PARENTS ===== -->
+  <section class="for-parents" id="parents" aria-labelledby="parents-heading">
+    <div class="container">
+      <div class="section-label centered" data-reveal>For Parents</div>
+      <h2 class="section-title centered" id="parents-heading" data-reveal>
+        The facts your family deserves to know
+      </h2>
+      <p class="section-sub centered" data-reveal>
+        Myths about epilepsy have prevented children from getting the care and inclusion they deserve. Here, we set the record straight.
+      </p>
+      <div class="myth-fact-grid" id="mythFactGrid">
+        <!-- JS renders these -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEIZURE FIRST AID ===== -->
+  <section class="first-aid" aria-labelledby="firstaid-heading">
+    <div class="container">
+      <div class="section-label centered" data-reveal>Seizure First Aid</div>
+      <h2 class="section-title centered" id="firstaid-heading" data-reveal>
+        Five steps that make every difference
+      </h2>
+      <p class="section-sub centered" data-reveal>
+        Knowing how to respond during a seizure can prevent serious injury. These steps are simple, evidence-based, and essential for every adult in a school setting.
+      </p>
+      <div class="first-aid-steps" data-reveal>
+        <div class="fa-step">
+          <div class="fa-step-num" aria-hidden="true">1</div>
+          <div class="fa-step-icon"><i class="fa-solid fa-head-side-brain" aria-hidden="true"></i></div>
+          <h3>Protect the Head</h3>
+          <p>Place something soft under the head. Clear away hard or sharp objects from the immediate area.</p>
+        </div>
+        <div class="fa-step">
+          <div class="fa-step-num" aria-hidden="true">2</div>
+          <div class="fa-step-icon"><i class="fa-solid fa-person-falling" aria-hidden="true"></i></div>
+          <h3>Turn on Side</h3>
+          <p>Gently roll the person onto their side (recovery position) to keep the airway clear.</p>
+        </div>
+        <div class="fa-step">
+          <div class="fa-step-num" aria-hidden="true">3</div>
+          <div class="fa-step-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
+          <h3>Time the Seizure</h3>
+          <p>Note the start time. If the seizure lasts longer than 5 minutes, seek emergency medical help immediately.</p>
+        </div>
+        <div class="fa-step">
+          <div class="fa-step-num" aria-hidden="true">4</div>
+          <div class="fa-step-icon"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></div>
+          <h3>Seek Help if Needed</h3>
+          <p>Call emergency services if: the seizure lasts more than 5 minutes, the person is injured, or this is their first known seizure.</p>
+        </div>
+        <div class="fa-step fa-step-warning">
+          <div class="fa-step-num" aria-hidden="true">5</div>
+          <div class="fa-step-icon"><i class="fa-solid fa-hand" aria-hidden="true"></i></div>
+          <h3>Never Restrain</h3>
+          <p>Do not hold the person down or place anything in their mouth. Stay calm and stay with them until the seizure passes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== RESOURCES ===== -->
+  <section class="resources" id="resources" aria-labelledby="resources-heading">
+    <div class="container">
+      <div class="section-label centered" data-reveal>Resource Centre</div>
+      <h2 class="section-title centered" id="resources-heading" data-reveal>
+        Tools for schools, teachers,<br />and families
+      </h2>
+      <p class="section-sub centered" data-reveal>
+        Download and print free materials developed by healthcare professionals and educators for use across Nigerian schools.
+      </p>
+
+      <!-- Filter -->
+      <div class="resource-filters" role="tablist" aria-label="Filter resources by category" data-reveal>
+        <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Resources</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="poster">Posters</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="form">Forms</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="checklist">Checklists</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="leaflet">Leaflets</button>
+        <button class="filter-btn" role="tab" aria-selected="false" data-filter="questionnaire">Questionnaires</button>
+      </div>
+
+      <div class="resource-grid" id="resourceGrid" role="list">
+        <!-- JS renders these -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <div class="section-label">Get Involved</div>
+          <h2 class="section-title" id="contact-heading">
+            Ready to make your<br />school epilepsy-safe?
+          </h2>
+          <p class="body-text">
+            Whether you are a school administrator, teacher, parent, healthcare provider, or community leader — there is a role for you in this project.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>No 1 Jimoh Street, Graceland Zaria, Kaduna State, Nigeria
+</span>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:info@epilepsysafeschool.org">info@epilepsysafeschool.org</a>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+2348035869303">+234 803 586 9303</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-reveal data-reveal-delay="150">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="name" name="name" class="form-input" placeholder=" " autocomplete="name" required aria-required="true" />
+                <label for="name" class="form-label">Full Name</label>
+                <span class="form-error" id="nameError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" class="form-input" placeholder=" " autocomplete="email" required aria-required="true" />
+                <label for="email" class="form-label">Email Address</label>
+                <span class="form-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" class="form-input" placeholder=" " required aria-required="true" />
+              <label for="subject" class="form-label">Subject</label>
+              <span class="form-error" id="subjectError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " required aria-required="true" rows="5"></textarea>
+              <label for="message" class="form-label">Your Message</label>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</span>
+              <span class="btn-loading" hidden><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Sending…</span>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+            <div class="success-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+            <h3>Message Received</h3>
+            <p>Thank you for reaching out. Our team will respond within two working days.</p>
+          </div>
+          <div class="form-error-toast" id="formErrorToast" hidden role="alert" aria-live="assertive">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="ESS_LOGO.png" alt="Epilepsy Safe School Project" class="footer-logo" />
+            <p>Equipping Nigerian schools with the knowledge and tools to protect every child living with epilepsy.</p>
+            
+          </div>
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul role="list">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#schools">For Schools</a></li>
+              <li><a href="#teachers">For Teachers</a></li>
+              <li><a href="#parents">For Parents</a></li>
+              <li><a href="#resources">Resources</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Our Partners</h4>
+            <ul role="list">
+              <li>Medical Mission Centre</li>
+              <li>Yonsei Institute for Global Health</li>
+              <li>Yonsei University Health System</li>
+              <li>Avison International Fellowship</li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Contact</h4>
+            <ul role="list">
+              <li><a href="mailto:info@epilepsysafeschool.org"><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@epilepsysafeschool.org</a></li>
+              <li><a href="tel:+2348035869303"><i class="fa-solid fa-phone" aria-hidden="true"></i> +234 803 586 9303</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="footerYear"></span> Epilepsy Safe School Project. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
